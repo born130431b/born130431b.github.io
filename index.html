@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Maybe My Studio · 게임 & 앱</title>
+<title>Maybe My Studio · 게임 & 앱</title><link rel="alternate" hreflang="ko" href="https://born130431b.github.io/"><link rel="alternate" hreflang="en" href="https://born130431b.github.io/index.en.html"><link rel="alternate" hreflang="x-default" href="https://born130431b.github.io/"><style id="studio-language-style">.studio-language{display:inline-flex!important;flex-wrap:nowrap;align-items:center;gap:2px;padding:3px;border:1px solid #48535a;border-radius:999px;white-space:nowrap;font:600 12px/1.2 Arial,sans-serif;margin-left:auto;flex-shrink:0}.studio-language a,.studio-language span{display:inline-block;color:#cbd5dc!important;padding:6px 9px;border-radius:999px;text-decoration:none;font-size:12px}.studio-language [aria-current=page]{color:#06231c!important;background:#72f1cb}.studio-language a:hover{color:#72f1cb!important}.studio-language a:focus-visible{outline:2px solid #72f1cb;outline-offset:2px}@media(max-width:680px){header,.header-wrap{height:auto!important;min-height:64px;flex-wrap:wrap!important;padding-block:8px!important;gap:8px!important}.header-links,.nav{flex-wrap:wrap!important}.studio-language{margin-left:0}.studio-language a,.studio-language span{font-size:11px;padding:5px 8px}}</style>
 <meta name="description" content="Maybe My Studio의 모바일 게임과 앱을 Google Play에서 만나고 다음 출시 일정을 확인하세요.">
 <style>
 *{box-sizing:border-box}body{margin:auto;background:#090c0e;color:white;font:16px Arial,"Malgun Gothic",sans-serif;word-break:keep-all;--mint:#72f1cb;--line:1px solid #31383b}
@@ -43,7 +43,7 @@ h1{font-size:clamp(36px,4.2vw,66px);letter-spacing:-.045em;line-height:1.06;marg
 @media(max-width:680px){.hero{display:flex;flex-direction:column-reverse;align-items:stretch;gap:18px;padding:20px 0;min-height:0}.art{border-radius:12px}h1{font-size:clamp(26px,6.7vw,32px);margin:0 0 12px;min-height:2.15em;display:flex;align-items:center}.controls{margin-top:12px;justify-content:center}.action{min-height:45px;display:flex;align-items:center}#schedule{font-size:16px}}
 @media(prefers-reduced-motion:no-preference){.fade{animation:reveal .35s ease-out}@keyframes reveal{from{opacity:.55}to{opacity:1}}}
 </style>
-<header><img src="studio.png" alt="Maybe My Studio"><div class="header-links"><a href="links/">게임·앱 설치</a><a href="press/">프레스킷</a><a href="https://www.instagram.com/maybe_my_studio">Instagram ↗</a><a href="mailto:maybemyportfolio@gmail.com">문의 ↗</a></div></header>
+<header><img src="studio.png" alt="Maybe My Studio"><div class="header-links"><a href="links/">게임·앱 설치</a><a href="press/">프레스킷</a><a href="https://www.instagram.com/maybe_my_studio">Instagram ↗</a><a href="mailto:maybemyportfolio@gmail.com">문의 ↗</a><div class="studio-language" role="group" aria-label="언어 선택"><span lang="ko" aria-current="page">한국어</span><a href="/index.en.html" data-language="en" lang="en">English</a></div></div></header>
 <main><div class="hero" role="region" aria-label="추천 게임과 앱" aria-roledescription="슬라이드 쇼">
 <div><h1 id="title">낙서전쟁: 공책 위 연필 액션</h1>
 <div class="action"><a id="play" href="games/doodlewars/">게임 소개 ↗</a><span id="schedule" hidden></span></div>
@@ -132,4 +132,4 @@ hero.onpointercancel=()=>{start=null;resetTimer()};
 hero.addEventListener('mouseenter',()=>{hovering=true;resetTimer()});hero.addEventListener('mouseleave',()=>{hovering=false;resetTimer()});hero.addEventListener('focusin',()=>{focused=true;resetTimer()});hero.addEventListener('focusout',e=>{if(!hero.contains(e.relatedTarget)){focused=false;resetTimer()}});document.addEventListener('visibilitychange',resetTimer);
 reduce.addEventListener('change',()=>setPaused(reduce.matches));
 setPaused(paused);show(0);
-</script></html>
+</script><script id="studio-language-script">(()=>{try{const key="maybe-my-studio-language";const root=location.pathname==="/";if(root&&localStorage.getItem(key)==="en"){location.replace("/index.en.html"+location.search+location.hash);return;}localStorage.setItem(key,document.documentElement.lang==="en"?"en":"ko");document.querySelectorAll(".studio-language a[data-language]").forEach(a=>a.addEventListener("click",()=>localStorage.setItem(key,a.dataset.language)));}catch{}})();</script></html>
