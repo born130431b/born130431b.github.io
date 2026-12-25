@@ -20,3 +20,5 @@ dialog{border:1px solid var(--line);border-radius:13px;background:#11151c;color:
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 @media(max-width:480px){.hero{padding-top:27px}.hero-stage.with-media.portrait img{max-height:420px}.hero-stage.no-media{min-height:170px}}
+
+.store-pending{font-size:12px;color:#b9bdc7;line-height:1.5;margin:5px 0 0}
