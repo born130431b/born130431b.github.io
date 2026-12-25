@@ -1,0 +1,74 @@
+{
+  "mochi": {
+    "package": "com.maybemystudio.mochi",
+    "url": "https://play-lh.googleusercontent.com/17T_mmZDuQ43wC6bYTmhgV8nc8nUpHXBGIMby99LxayaiNBjVIjXTrV24xww1yF_4iq4mlG7Rl-h3nNY-VulOA=s0-br30",
+    "source_format": "PNG",
+    "source_dimensions": "512x512"
+  },
+  "greengo": {
+    "package": "com.maybemy.greengo",
+    "url": "https://play-lh.googleusercontent.com/edPEn6Gv6-Ox6ZlX0Bz7CLKWdvqBEuf75dytHtvHKxFqg-wVjJ51IFs3NGCuMl46ZHGovTzJTKbfuqlfewtnxg=s0-br30",
+    "source_format": "JPEG",
+    "source_dimensions": "512x512"
+  },
+  "fortyentrants": {
+    "package": "com.maybemystudio.fortyentrants",
+    "url": "https://play-lh.googleusercontent.com/pcsb/AEecphaRHWsFrF3xUZN-4Y4ieCe2IEtiHqknU37slujFpA9p2COvNHLvYoQNt4eKV1WovQNtFfPfPOgjidh51pzS0rBBD1QEzbg=s0-br30",
+    "source_format": "PNG",
+    "source_dimensions": "512x512"
+  },
+  "monsterbreak": {
+    "package": "com.maybemystudio.monsterbreak",
+    "url": "https://play-lh.googleusercontent.com/mgKi247rIpaLrq0IGDuqOC-_y85GApiRRh6594VxQkfyZjr-vdgR0ll9e33_4Jv8OHaaukr24VxaYjLZey8RvA=s0-br30",
+    "source_format": "PNG",
+    "source_dimensions": "512x512"
+  },
+  "blackthrone": {
+    "package": "com.maybemystudio.blackthrone",
+    "url": "https://play-lh.googleusercontent.com/kdLRPrFuUXPVO-N2MArF77cwjMa6KWHlx6Esdh_vU4ea7bcy_i5uJdUjpraLf0tRbl5J-8F2v_M_YPKVPrlKblI=s0-br30",
+    "source_format": "PNG",
+    "source_dimensions": "512x512"
+  },
+  "doodlewars": {
+    "package": "com.maybemystudio.doodlewars",
+    "url": "https://play-lh.googleusercontent.com/pcsb/AEecphbYrYgTKmHshMqU6MDQRHQVgcYPvcie4TdiWgD0-3NGnE6flyGVEjZHcurDZECB6o-sW-ExDvPowFIxradynZAmAlD6RA=s0-br30",
+    "source_format": "PNG",
+    "source_dimensions": "512x512"
+  },
+  "wheremybite": {
+    "package": "com.maybemystudio.wheremybite",
+    "url": "https://play-lh.googleusercontent.com/pcsb/AEecphZhS3uAyEZwdow-1iYnJ4MlDJCuS9CMQMyM_GaUt6HJWNZvGd2-ns0Hghis-MgJw2IkYh6S2LSG05zOWuUke9qQV_AtFxw=s0-br30",
+    "source_format": "PNG",
+    "source_dimensions": "512x512"
+  },
+  "arcanegatefr": {
+    "package": "com.maybemystudio.arcanegatefr",
+    "url": "https://play-lh.googleusercontent.com/pcsb/AEecphbMaC01OO4kQ8EAkQcsUihtMrVcjD57Pmt2LJh5c8TjUDcHJhgmXOu8qX920UxJBGvq6h2LBoaBj-k064VHjzLVJMOpdA=s0-br30",
+    "source_format": "PNG",
+    "source_dimensions": "512x512"
+  },
+  "hopandharvest": {
+    "package": "com.maybemystudio.hopandharvest",
+    "url": "https://play-lh.googleusercontent.com/pcsb/AEecphbFltUMQhNIr21GfsbqJFxHBq76Ai3XYOx83-1oHJGIaZ39Ig7M1tgelZpTQp1P_ixipkajH5iJlFcQV-kQidFUwvUF2-c=s0-br30",
+    "source_format": "PNG",
+    "source_dimensions": "512x512"
+  },
+  "endgame": {
+    "package": "com.maybemystudio.endgame",
+    "url": "https://play-lh.googleusercontent.com/hQykEb43OACHXmaJtd_iQonyC2BfN7v3cRwPLZ8-GKwP14MKPUY5oALYLXG2p09wOtWirmKjipCWAJOSLSDDxSU=s0-br30",
+    "source_format": "PNG",
+    "source_dimensions": "512x512"
+  },
+  "shadowbounce": {
+    "package": "com.maybemystudio.shadowbounce",
+    "url": "https://play-lh.googleusercontent.com/lo5_szVY5fEVx6qsUnPXFWH0rKN0puoOFDMuZLM6kMDHqcn-imVbYKEpGsodd_eBUg94imadI1w0BhgvCRYE=s0-br30",
+    "source_format": "PNG",
+    "source_dimensions": "512x512"
+  },
+  "qr_generator": {
+    "package": "com.maybemyportfolio.qr_generator",
+    "url": "https://play-lh.googleusercontent.com/Sq8YfburxvvenynLU1YDVp-0qDzRJuhk70_XKxmjOophWH_cAQGS_7ntZNTaMnBYEcb8eyoXupibzcQ3fL8f=s0-br30",
+    "source_format": "PNG",
+    "source_dimensions": "512x512"
+  }
+}
